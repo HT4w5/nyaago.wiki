@@ -58,3 +58,21 @@ Configs for traffic analyzer.
 |:--|:--|:--:|:--:|
 |record_ttl|Store duration of a client record. Possible units: s, m, h.|"2h"|string|
 |leak_rate|Bucket leak rate. Possible units: B, kB, MB, GB, TB, PB.|"10MB"|string|
+|capacity|Bucket capacity. Possible units: B, kB, MB, GB, TB, PB.|"6GB"|string|
+|filter_mode|Request filter mode. Possible modes: "none", "include-only", "exclude-only", "include-exclude", "exclude-include"|"none"|string|
+|include|Include request filters.|[]|[]RequestFilter|
+|exclude|Exclude request filters.|[]|[]RequestFilter|
+|cache|Analyzer cache config.|N/A|CacheConfig|
+- RequestFilter:
+  |Key|Description|Default|Type|
+  |:--|:--|:--:|:--:|
+  |url_regex|Regex for matching request URL.|""|string|
+  |prefix|Prefix for matching request client IP.|""|string|
+
+- CacheConfig:
+  |Key|Description|Default|Type|
+  |:--|:--|:--:|:--:|
+  |shards|Number of cache shards, value must be a power of two. See [bigcache](https://pkg.go.dev/github.com/allegro/bigcache#Config).|1024|int|
+  |clean_interval|Interval between removing expired records. See [bigcache](https://pkg.go.dev/github.com/allegro/bigcache#Config).|"5m"|string|
+  |rps|Estimated requests per second. Used only to calculate initial size for cache shards. See [bigcache](https://pkg.go.dev/github.com/allegro/bigcache#Config).|10|int|
+  |max_size|Max cache size. Must be larger than  See [bigcache](https://pkg.go.dev/github.com/allegro/bigcache#Config).|"1GB"|string|
