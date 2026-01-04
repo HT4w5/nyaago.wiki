@@ -75,7 +75,7 @@ Configs for traffic analyzer.
   |shards|Number of cache shards, value must be a power of two. See [bigcache](https://pkg.go.dev/github.com/allegro/bigcache#Config).|1024|int|
   |clean_interval|Interval between removing expired records. See [bigcache](https://pkg.go.dev/github.com/allegro/bigcache#Config).|"5m"|string|
   |rps|Estimated requests per second. Used only to calculate initial size for cache shards. See [bigcache](https://pkg.go.dev/github.com/allegro/bigcache#Config).|10|int|
-  |max_size|Max cache size. Must be larger than  See [bigcache](https://pkg.go.dev/github.com/allegro/bigcache#Config).|"1GB"|string|
+  |max_size|Max cache size. Must be larger than 1MB. See [bigcache](https://pkg.go.dev/github.com/allegro/bigcache#Config).|"1GB"|string|
 
 # Ingress
 Config for web server log ingress.
