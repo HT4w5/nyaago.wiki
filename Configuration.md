@@ -1,0 +1,1 @@
+Nyaago reads config from one JSON file. The user can specify the config file with `nyaago -c </path/to/config>`. `${cwd}/config.json` is used if not specified.
