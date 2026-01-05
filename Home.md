@@ -9,5 +9,7 @@ Nyaago is a per-IP rate limiter for web servers. It follows web server logs and 
 # Index
 
 [Setup](https://github.com/HT4w5/nyaago/wiki/Setup)
+
 [Configuration reference](https://github.com/HT4w5/nyaago/wiki/Configuration-Reference)
+
 [API reference](https://github.com/HT4w5/nyaago/wiki/API-Reference)
